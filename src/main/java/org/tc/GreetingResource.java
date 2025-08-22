@@ -1,4 +1,4 @@
-package pe.com.quarkus;
+package org.tc;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
