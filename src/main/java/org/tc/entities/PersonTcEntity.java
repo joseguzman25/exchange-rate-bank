@@ -4,6 +4,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
+import jakarta.validation.constraints.NotBlank;
 
 @Entity
 public class PersonTcEntity {
@@ -12,6 +13,7 @@ public class PersonTcEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     public Long id;
 
+    @NotBlank
     public String dni;
 
     public String names;
